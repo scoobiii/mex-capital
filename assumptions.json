@@ -1,0 +1,36 @@
+{
+  "model_version": "0.1.0",
+  "currency": "BRL",
+  "price_basis": "constant_2026",
+  "forecast_start": 2026,
+  "forecast_end": 2076,
+  "historical_plan_anchors": {
+    "revenue_brl": {"2030": 250000000, "2035": 1300000000, "2045": 7000000000, "2076": 75000000000},
+    "ebitda_brl": {"2030": 10000000, "2035": 195000000, "2045": 1400000000, "2076": 21800000000},
+    "fcf_brl": {"2030": -130000000, "2035": -150000000, "2045": 100000000, "2055": 1100000000, "2065": 2900000000, "2076": 5500000000}
+  },
+  "capex_envelope_2026_2030_brl": {
+    "dataix_cloud": {"low": 220000000, "high": 350000000},
+    "mex_energia": {"low": 50000000, "high": 120000000},
+    "mex_silicon": {"low": 70000000, "high": 160000000},
+    "parametrix_vuc": {"low": 25000000, "high": 50000000},
+    "mex_ai": {"low": 20000000, "high": 40000000},
+    "turbix": {"low": 25000000, "high": 50000000},
+    "working_capital_contingency": {"low": 90000000, "high": 130000000}
+  },
+  "funding_mix_scenario_only": {
+    "equity": 0.35,
+    "corporate_debt": 0.25,
+    "project_finance": 0.25,
+    "public_funding_conditional": 0.10,
+    "partners_prepayments": 0.05,
+    "is_commitment": false
+  },
+  "opening_balance_2026_01_01": null,
+  "annual_drivers": {},
+  "notes": [
+    "Historical anchors are planning hypotheses, not actual results.",
+    "No opening balance or annual operational/financing drivers were recovered.",
+    "The engine refuses to fabricate missing inputs."
+  ]
+}
