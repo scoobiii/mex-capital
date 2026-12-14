@@ -1,0 +1,43 @@
+{
+  "repository": "scoobiii/mex-capital",
+  "project": "MEX Capital — consolidação de CAPEX do portfólio MEX (não é projeto de ativo)",
+  "currency": "BRL",
+  "capex_amount_brl": null,
+  "capex_class": "UNVERIFIED",
+  "capex_basis": null,
+  "estimate_class": "UNVERIFIED",
+  "portfolio_envelope_scenario_brl": {
+    "low": 500000000,
+    "high": 900000000,
+    "period": "2026-2030",
+    "status": "ILLUSTRATIVE_NOT_APPROVED"
+  },
+  "portfolio_envelope_class_scenario": "STRATEGIC",
+  "classification_note": "O envelope consolidado de R$500–900m é cenário bruto ilustrativo, não CAPEX aprovado nem atribuível a uma empresa/projeto. CAPEX por repo/ativo permanece UNVERIFIED até consolidação sem dupla contagem e com fontes.",
+  "gates": {
+    "PORTFOLIO_BASELINE": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "FEL1_CAPEX_SCREEN": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "FEL2_ESTIMATE_VALIDATION": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "FEL3_FUNDING_MODEL": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "INVESTMENT_APPROVAL": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "DISBURSEMENT_CONTROL": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    }
+  }
+}
