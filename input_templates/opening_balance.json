@@ -1,0 +1,16 @@
+{
+  "as_of": "2026-01-01",
+  "currency": "BRL",
+  "cash": null,
+  "net_working_capital": null,
+  "ppe": null,
+  "intangibles": null,
+  "debt": null,
+  "other_liabilities": null,
+  "share_capital": null,
+  "retained_earnings": null,
+  "source_documents": [],
+  "prepared_by": null,
+  "reviewed_by": null,
+  "status": "UNVERIFIED"
+}
