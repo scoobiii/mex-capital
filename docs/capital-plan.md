@@ -71,8 +71,8 @@ O mix anterior (35% equity, 25% dívida corporativa, 25% project finance, 10% fo
 Não custodiar, gerir ou distribuir recursos de terceiros como atividade regulada sem análise e autorizações. Ofertas de valores mobiliários, gestão de fundos, securitização e crowdfunding exigem análise regulatória e jurídica específica.
 
 ## Backlog relacionado
-- BP IFRS e forecast por FEL: issue a ser vinculado a este documento.
-- RI, disclosure calendar e data room por FEL: issue a ser vinculado a este documento.
-- Controles de premissas, segregação e aprovação: mex-capital issue #2.
+- BP IFRS e forecast por FEL: [issue #4](https://github.com/scoobiii/mex-capital/issues/4).
+- RI, disclosure calendar e data room por FEL: [issue #5](https://github.com/scoobiii/mex-capital/issues/5).
+- Controles de premissas, segregação e aprovação: [issue #2](https://github.com/scoobiii/mex-capital/issues/2).
 
 Nenhum incentivo, crédito, investidor, contrato ou financiamento é garantido até aprovação e documentação.
